@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nida's Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Welcome to Nida's Store 🛍️</h1>
+
+<div class="products">
+
+    <div class="card">
+        <h3>Running Shoes</h3>
+        <p>Price: ₹3000</p>
+        <button onclick="addItem('Running Shoes', 3000)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <h3>Smart Watch</h3>
+        <p>Price: ₹1000</p>
+        <button onclick="addItem('Smart Watch', 1000)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <h3>Hand Bag</h3>
+        <p>Price: ₹4000</p>
+        <button onclick="addItem('Hand Bag', 4000)">Add to Cart</button>
+    </div>
+
+</div>
+
+<h2>Your Cart 🛒</h2>
+<ul id="cartList"></ul>
+
+<p id="total">Total: ₹0</p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
